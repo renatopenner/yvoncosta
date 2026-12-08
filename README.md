@@ -24,9 +24,10 @@ O site envia telemetria anônima (sem cookies, sem IP e sem identificação pess
 
 - Script único: `js/telemetria.js`, incluído no fim de todas as páginas.
 - Endpoints (tentados em ordem até um responder OK):
-  - `https://pennerserver2.tail69feb4.ts.net/monitor/api/web-analytics/hit` (oficial)
   - `https://baixa.duckdns.org:8095/monitor/api/web-analytics/hit`
   - `https://pennerflix.duckdns.org:8095/monitor/api/web-analytics/hit`
+  - `https://pennerserver2.tail69feb4.ts.net/monitor/api/web-analytics/hit` (oficial, mas bloqueado por
+    Private Network Access quando o visitante está na tailnet — por isso é o último)
 - O evento é gravado em `web_analytics.db` (`site = yvoncosta`) e aparece no card
   "Outros Sites" do painel, junto com o Google Search Console.
 - **Não usar** o antigo Cloudflare Worker `penner-monitor-hit.renatopenner.workers.dev`:

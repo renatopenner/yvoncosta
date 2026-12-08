@@ -17,10 +17,14 @@
 
   var SITE = 'yvoncosta';
 
+  // Ordem: o domínio Tailscale Funnel fica por último porque, quando o
+  // visitante está na tailnet, o Chrome resolve o nome para o IP 100.x e
+  // bloqueia por Private Network Access (CORS "local address space").
+  // Os dois DuckDNS funcionam de dentro e de fora da rede.
   var ENDPOINTS = [
-    'https://pennerserver2.tail69feb4.ts.net/monitor/api/web-analytics/hit',
     'https://baixa.duckdns.org:8095/monitor/api/web-analytics/hit',
-    'https://pennerflix.duckdns.org:8095/monitor/api/web-analytics/hit'
+    'https://pennerflix.duckdns.org:8095/monitor/api/web-analytics/hit',
+    'https://pennerserver2.tail69feb4.ts.net/monitor/api/web-analytics/hit'
   ];
 
   var fila = [];
