@@ -331,6 +331,24 @@
     // BASE DE DADOS CRONOLÓGICA DAS PALESTRAS E VÍDEOS DO CEYC
     const ACERVO_PALESTRAS = [
       {
+        id: "palestra-saude-mental-depressao-vazio-2026",
+        dataIso: "2026-12-07",
+        dataExibicao: "07 de Dezembro de 2026",
+        diaSemana: "Segunda-feira",
+        youtubeId: "qdBatkZOe8E",
+        youtubeUrl: "https://youtu.be/qdBatkZOe8E",
+        titulo: "Saúde Mental à Luz do Espiritismo: Depressão e Vazio Existencial",
+        palestrante: "Clodomil Moura",
+        categoria: "Saúde Mental à Luz do Espiritismo",
+        departamento: "Diretoria de Assistência Espiritual (DAE) • CEYC",
+        resumo: "Integrando neurociência, a Logoterapia de Viktor Frankl e a Doutrina Espírita (O Evangelho segundo o Espiritismo e Joanna de Ângelis), a palestra contrasta a casa erguida sobre a areia — marcada pelo ego, ilusão, apego exterior e vazio existencial — com a casa edificada sobre a rocha do Self, da caridade, do autoamor, do dever e do sentido transcendente da vida.",
+        citacao: "Um homem pode nascer numa posição penosa e difícil, exatamente para obrigá-lo a buscar meios de vencer as dificuldades. O mérito consiste em suportar sem lamentações as consequências dos males que não se podem evitar.",
+        fonteCitacao: "O Evangelho segundo o Espiritismo (Cap. V, item 26)",
+        thumbnail: "assets/img/saude-mental-depressao-vazio-2026.jpg",
+        cartaz: "assets/img/saude-mental-depressao-vazio-2026.jpg",
+        destaqueInicial: true
+      },
+      {
         id: "palestra-jessie-james-reencarnacao",
         dataIso: "2026-11-09",
         dataExibicao: "09 de Novembro de 2026",
@@ -344,8 +362,7 @@
         citacao: "A encarnação, para todos os Espíritos, é apenas um estado transitório. É uma empreitada que Deus lhes impõe, no início da existência, como primeira prova do uso que farão de seu livre-arbítrio.",
         fonteCitacao: "O Evangelho segundo o Espiritismo (Cap. IV, item 25)",
         thumbnail: "assets/img/palestra-jessie-james-reencarnacao.jpg",
-        cartaz: "assets/img/evento-saude-mental.jpg",
-        destaqueInicial: true
+        cartaz: "assets/img/evento-saude-mental.jpg"
       },
       {
         id: "palestra-clodomil-influencias",
@@ -478,6 +495,12 @@
                 </div>
                 <span>Expositor: <span class="text-forest-950 font-extrabold">${v.palestrante}</span></span>
               </div>
+
+              ${v.resumo ? `
+                <p class="text-xs sm:text-sm text-forest-900/80 leading-relaxed">
+                  ${v.resumo}
+                </p>
+              ` : ""}
 
               ${v.citacao ? `
                 <blockquote class="p-3.5 rounded-2xl bg-sand-50 border-l-4 border-forest-600 italic text-xs sm:text-sm text-gray-700 leading-relaxed">
