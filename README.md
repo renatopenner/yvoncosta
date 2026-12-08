@@ -17,5 +17,21 @@ Site institucional moderno, responsivo e acolhedor do **Centro Espírita Yvon Co
 - Integração interativa com Google Maps e player responsivo de Ações Sociais (Colônia do Prata)
 - Botão "Copiar Chave PIX" integrado com 1 clique
 
+## Monitor de acessos (PennerServer)
+
+O site envia telemetria anônima (sem cookies, sem IP e sem identificação pessoal) para o
+**PennerServer Monitor**, em [monitor#outros](https://pennerserver2.tail69feb4.ts.net/monitor#outros).
+
+- Script único: `js/telemetria.js`, incluído no fim de todas as páginas.
+- Endpoints (tentados em ordem até um responder OK):
+  - `https://pennerserver2.tail69feb4.ts.net/monitor/api/web-analytics/hit` (oficial)
+  - `https://baixa.duckdns.org:8095/monitor/api/web-analytics/hit`
+  - `https://pennerflix.duckdns.org:8095/monitor/api/web-analytics/hit`
+- O evento é gravado em `web_analytics.db` (`site = yvoncosta`) e aparece no card
+  "Outros Sites" do painel, junto com o Google Search Console.
+- **Não usar** o antigo Cloudflare Worker `penner-monitor-hit.renatopenner.workers.dev`:
+  ele foi desativado e o DNS não resolve mais (foi o motivo de os acessos pararem em 20/11/2026).
+- Também são contados: cliques em YouTube, WhatsApp, mapas, botão PIX e downloads de EPUB/PDF.
+
 ---
 *Desenvolvido e mantido com dedicação por Renato Penner.*
