@@ -1,332 +1,131 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Livraria Física • Centro Espírita Yvon Costa</title>
-  <meta name="description" content="Conheça as 50 obras espíritas mais lidas disponíveis presencialmente na Livraria do Centro Espírita Yvon Costa em Belém - PA. Obras Básicas de Allan Kardec, Coleção André Luiz e clássicos.">
-
+  <title>Livraria Física — Centro Espírita Yvon Costa</title>
+  <meta name="description" content="Catálogo das 50 obras espíritas disponíveis na livraria física do Centro Espírita Yvon Costa em Belém/PA.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forest: {
-              50: '#f2f8f5',
-              100: '#e1efe8',
-              200: '#c5e0d4',
-              300: '#9bc8b7',
-              400: '#6ba993',
-              500: '#488c75',
-              600: '#35715e',
-              700: '#2c5b4d',
-              800: '#254a3f',
-              900: '#1e3d34',
-              950: '#0e241e'
-            },
-            sand: {
-              50: '#faf8f5',
-              100: '#f4f0e9',
-              200: '#e8dfd2',
-              300: '#d7c7b2',
-              400: '#c2ab90',
-              500: '#b19374'
-            },
-            gold: {
-              400: '#e5c07b',
-              500: '#d4af37',
-              600: '#b89628'
-            }
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Cinzel"', 'serif'],
-          }
-        }
-      }
-    }
-  </script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <style>
-    .glass-header {
-      background: rgba(250, 248, 245, 0.9);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/theme.css">
 </head>
+<body data-page="livraria" class="min-h-screen flex flex-col bg-surface text-on-surface font-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 
-<body class="bg-sand-50 text-gray-800 font-sans antialiased selection:bg-forest-100 selection:text-forest-900">
+  <div id="site-header"></div>
 
-  <!-- Faixa de Aviso: agenda de dezembro no CEYC -->
-  <a href="index.html#convite" class="block bg-gold-500 hover:bg-gold-400 text-forest-950 transition-colors">
-    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center text-xs sm:text-sm font-semibold tracking-wide">
-      <span class="inline-flex items-center gap-1.5"><i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i><strong>Hoje, 07/12 às 19h</strong> · Saúde Mental à Luz do Espiritismo: Depressão e Vazio Existencial</span>
-      <span class="hidden sm:inline text-forest-900/50">•</span>
-      <span class="hidden sm:inline underline underline-offset-2">Ver convite</span>
-    </div>
-  </a>
-
-  <!-- Barra de Topo -->
-  <div class="bg-forest-950 text-forest-200 text-xs py-2 px-4 border-b border-forest-900/60">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
-      <div class="flex items-center gap-2">
-        <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-ping"></span>
-        <span class="tracking-wide">Centro Espírita Yvon Costa • Fundado em 11 de Fevereiro de 1926 • Belém/PA</span>
-      </div>
-      <div class="flex items-center gap-4 text-[11px] text-forest-300">
-        <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3 text-gold-400"></i> Tv. Castelo Branco, 870</span>
-        <span class="hidden md:inline">•</span>
-        <span class="hidden md:inline">Livraria Física & Biblioteca Virtual Gratuita</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Header / Navbar -->
-  <header class="sticky top-0 z-50 glass-header border-b border-sand-200/80 transition-all duration-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
-
-        <a href="index.html" class="flex items-center gap-3 shrink-0 group">
-          <div class="w-11 h-11 rounded-full bg-white p-1 border border-forest-600/20 shadow-sm flex items-center justify-center transition-transform group-hover:scale-105">
-            <img src="assets/img/logo.jpg" alt="Logo Centro Espírita Yvon Costa" class="w-full h-full object-contain rounded-full">
-          </div>
-          <div>
-            <span class="block font-serif font-bold text-base sm:text-lg text-forest-950 tracking-wider uppercase leading-none">Yvon Costa</span>
-            <span class="block text-[11px] text-forest-700 tracking-widest uppercase font-semibold mt-1">Centro Espírita • Fundado em 1926</span>
-          </div>
+  <main class="flex-1">
+    <section class="bg-surface-container-low border-b border-outline-variant/30 py-12 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <span class="font-label-sm text-label-sm text-secondary uppercase">Livraria Física • Aquisição Presencial</span>
+          <h1 class="font-headline-lg-mobile lg:font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-2">
+            Livraria do Yvon Costa
+          </h1>
+          <p class="font-body-md sm:font-body-lg text-body-md sm:text-body-lg text-on-surface-variant mt-3 max-w-2xl">
+            Conheça as <strong class="text-primary">50 obras espíritas mais lidas</strong> — com destaque para a Codificação de Allan Kardec e a Coleção André Luiz — disponíveis presencialmente em nossa sede.
+          </p>
+        </div>
+        <a href="biblioteca.html" class="inline-flex items-center justify-center gap-2 border border-primary-container text-primary font-label-lg px-5 py-3 rounded-lg hover:bg-surface-container-lowest transition-colors self-start md:self-auto shrink-0">
+          <span class="material-symbols-outlined text-lg">download</span>
+          <span>Ver Biblioteca Gratuita</span>
         </a>
-
-        <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-xs font-semibold uppercase tracking-wider text-gray-600">
-          <a href="index.html#inicio" class="whitespace-nowrap hover:text-forest-800 transition py-1 border-b-2 border-transparent hover:border-forest-700">Início</a>
-          <a href="palestras.html" class="whitespace-nowrap hover:text-forest-800 transition py-1 border-b-2 border-transparent hover:border-forest-700">Palestras</a>
-          <a href="livraria.html" class="whitespace-nowrap text-white font-bold bg-forest-900 px-3.5 py-1.5 rounded-full shadow-sm inline-flex items-center gap-1.5">
-            <i data-lucide="book-marked" class="w-3.5 h-3.5 text-gold-400"></i> Livraria
-          </a>
-          <a href="biblioteca.html" class="whitespace-nowrap text-forest-900 font-bold bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200 hover:bg-emerald-100 transition inline-flex items-center gap-1.5">
-            <i data-lucide="book-open" class="w-3.5 h-3.5 text-forest-700"></i> Biblioteca Virtual
-          </a>
-          <a href="eventos.html" class="whitespace-nowrap text-forest-950 font-bold bg-gold-400/25 px-3 py-1.5 rounded-full border border-gold-500/40 hover:bg-gold-400/40 transition inline-flex items-center gap-1.5"><i data-lucide="calendar-heart" class="w-3.5 h-3.5 text-gold-600"></i> Eventos</a>`n          <a href="index.html#programacao" class="whitespace-nowrap hover:text-forest-800 transition py-1 border-b-2 border-transparent hover:border-forest-700">Horários</a>
-          <a href="index.html#projetos" class="whitespace-nowrap hover:text-forest-800 transition py-1 border-b-2 border-transparent hover:border-forest-700 inline-flex items-center gap-1 text-forest-900 font-bold">
-            <span>Doe PIX</span>
-            <i data-lucide="heart" class="w-3.5 h-3.5 text-forest-700 fill-forest-700/20"></i>
-          </a>
-        </nav>
-
-        <button id="mobile-menu-btn" class="lg:hidden p-2 text-forest-950 focus:outline-none" aria-label="Menu de navegação">
-          <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
-          <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
-        </button>
       </div>
-    </div>
+    </section>
 
-    <div id="mobile-menu" class="hidden lg:hidden bg-sand-50/95 backdrop-blur-xl border-b border-sand-200 px-6 py-6 shadow-2xl space-y-3">
-      <a href="index.html#inicio" class="mobile-link block text-sm font-semibold uppercase tracking-wider text-forest-950">Início</a>
-      <a href="palestras.html" class="mobile-link block text-sm font-semibold uppercase tracking-wider text-forest-950">Palestras & Vídeos</a>
-      <a href="livraria.html" class="mobile-link block text-sm font-bold uppercase tracking-wider text-white bg-forest-900 p-2.5 rounded-xl flex items-center justify-between">
-        <span>📚 Livraria Física (50 Obras)</span>
-        <span class="text-[10px] bg-gold-400 text-forest-950 px-2 py-0.5 rounded-full font-bold">Presencial</span>
-      </a>
-      <a href="biblioteca.html" class="mobile-link block text-sm font-bold uppercase tracking-wider text-forest-950 bg-emerald-50 p-2.5 rounded-xl border border-emerald-200 flex items-center justify-between">
-        <span>📖 Biblioteca Virtual (100 EPUBs)</span>
-        <span class="text-[10px] bg-forest-800 text-white px-2 py-0.5 rounded-full font-bold">Grátis</span>
-      </a>
-      <a href="eventos.html" class="whitespace-nowrap text-forest-950 font-bold bg-gold-400/25 px-3 py-1.5 rounded-full border border-gold-500/40 hover:bg-gold-400/40 transition inline-flex items-center gap-1.5"><i data-lucide="calendar-heart" class="w-3.5 h-3.5 text-gold-600"></i> Eventos</a>`n          <a href="eventos.html" class="mobile-link block text-sm font-bold uppercase tracking-wider text-forest-950 bg-gold-400/20 p-2.5 rounded-xl border border-gold-500/35 flex items-center justify-between"><span>📅 Agenda &amp; Eventos</span><span class="text-[10px] bg-gold-500 text-forest-950 px-2 py-0.5 rounded-full font-bold">Dezembro</span></a>`n      <a href="index.html#programacao" class="mobile-link block text-sm font-semibold uppercase tracking-wider text-forest-950">Horários</a>
-      <a href="index.html#projetos" class="mobile-link block text-sm font-semibold uppercase tracking-wider text-forest-950">Ações Sociais & PIX</a>
-    </div>
-  </header>
-
-  <main class="py-10 lg:py-14">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <!-- Cabeçalho -->
-      <div class="text-center max-w-3xl mx-auto mb-10">
-        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-forest-700 mb-2">
-          <span class="w-6 h-px bg-forest-600"></span>
-          <span>Livraria Física • Aquisição Presencial</span>
-          <span class="w-6 h-px bg-forest-600"></span>
-        </div>
-        <h1 class="font-serif text-3xl sm:text-5xl text-forest-950 font-bold tracking-tight">
-          Livraria do Yvon Costa
-        </h1>
-        <p class="text-sm sm:text-base text-gray-600 mt-3 font-light leading-relaxed">
-          Conheça as <strong class="font-semibold text-forest-900">50 obras espíritas mais lidas</strong> — com destaque para a Codificação de Allan Kardec e a Coleção André Luiz — disponíveis para compra presencial em nossa sede em Belém do Pará.
-        </p>
-      </div>
-
-      <!-- Aviso de Compra Presencial -->
-      <div class="bg-gradient-to-r from-forest-950 via-forest-900 to-forest-950 text-white rounded-3xl p-6 sm:p-8 mb-10 shadow-xl border border-forest-800 flex flex-col lg:flex-row items-center justify-between gap-6">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-8">
+      <!-- Banner Presencial -->
+      <div class="bg-primary-container text-on-primary rounded-2xl p-6 sm:p-8 shadow-editorial flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
         <div class="flex items-start gap-4">
-          <div class="w-12 h-12 rounded-2xl bg-gold-400/15 border border-gold-400/30 flex items-center justify-center shrink-0">
-            <i data-lucide="store" class="w-6 h-6 text-gold-400"></i>
+          <div class="w-12 h-12 rounded-xl bg-tertiary-container text-secondary-fixed flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-2xl">storefront</span>
           </div>
-          <div>
-            <span class="text-[11px] font-bold uppercase tracking-widest text-gold-400 block mb-1">Atendimento Presencial na Sede</span>
-            <h2 class="font-serif text-xl sm:text-2xl font-bold text-white">Adquira seus livros diretamente no Centro Espírita Yvon Costa</h2>
-            <p class="text-xs sm:text-sm text-forest-200 mt-1.5 font-light max-w-2xl">
-              Não realizamos vendas online nem entregas. Todo o valor arrecadado na livraria física ajuda a manter as atividades gratuitas e as obras assistenciais da nossa Casa.
+          <div class="space-y-1.5">
+            <span class="font-label-sm text-label-sm text-secondary-fixed uppercase">Atendimento Presencial na Sede</span>
+            <h2 class="font-headline-sm text-headline-sm text-on-primary">Adquira seus livros diretamente na Casa</h2>
+            <p class="font-body-sm text-body-sm text-on-primary-container max-w-2xl">
+              Não realizamos vendas online nem entregas. Todo o valor arrecadado na livraria física ajuda a manter as atividades gratuitas e as obras assistenciais do Centro Espírita Yvon Costa.
             </p>
-            <div class="flex flex-wrap items-center gap-4 mt-3 text-xs text-forest-100">
-              <span class="inline-flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-400"></i> Tv. Francisco Caldeira Castelo Branco, 870 — São Brás, Belém/PA</span>
-              <span class="inline-flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-gold-400"></i> Domingos (09h–11h) • Ter/Qua/Qui/Sáb nos horários de estudo</span>
-            </div>
           </div>
         </div>
-        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full lg:w-auto">
-          <a href="index.html#localizacao" class="px-5 py-3 bg-gold-400 hover:bg-gold-500 text-forest-950 font-bold text-xs uppercase tracking-wider rounded-xl text-center transition shadow-md inline-flex items-center justify-center gap-2">
-            <i data-lucide="navigation" class="w-4 h-4"></i> Como Chegar
+        <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
+          <a href="horarios.html" class="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary font-label-lg px-5 py-3 rounded-lg hover:bg-secondary-fixed-dim hover:text-on-secondary-fixed transition-colors">
+            <span class="material-symbols-outlined text-lg">schedule</span>
+            <span>Ver Horários</span>
           </a>
-          <a href="biblioteca.html" class="px-5 py-3 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-xl text-center transition border border-white/20 inline-flex items-center justify-center gap-2">
-            <i data-lucide="download" class="w-4 h-4"></i> Ver E-books Grátis
+          <a href="doacoes.html" class="inline-flex items-center justify-center gap-2 border border-secondary-fixed/50 text-on-primary font-label-lg px-5 py-3 rounded-lg hover:bg-tertiary-container transition-colors">
+            <span class="material-symbols-outlined text-lg">location_on</span>
+            <span>Como Chegar</span>
           </a>
         </div>
       </div>
 
       <!-- Busca e Filtros -->
-      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-sand-200 shadow-sm mb-8 space-y-4">
+      <div class="bg-surface-container-lowest rounded-2xl p-5 sm:p-6 border border-outline-variant/40 shadow-sm space-y-4">
         <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
           <div class="relative flex-1">
-            <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
-            <input id="busca-livraria" type="text" placeholder="Buscar por título, autor ou tema (ex: Nosso Lar, Kardec, André Luiz)..."
-              class="w-full pl-11 pr-4 py-3 rounded-xl border border-sand-300 bg-sand-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-forest-600 focus:bg-white transition">
+            <span class="material-symbols-outlined text-outline absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+            <input id="busca-livraria" type="search" placeholder="Buscar por título, autor ou tema (ex: Nosso Lar, Kardec, André Luiz)..."
+              class="w-full pl-11 pr-4 py-3 rounded-xl border border-outline-variant/60 bg-surface-container-low/50 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition">
           </div>
-          <div class="flex items-center justify-between md:justify-end gap-3">
-            <span id="contador-livraria" class="text-xs font-mono font-bold text-forest-800 bg-forest-50 px-3.5 py-2 rounded-xl border border-forest-200">
-              50 Obras
-            </span>
-          </div>
+          <span id="contador-livraria" class="text-xs font-mono font-bold text-primary bg-surface-container-low px-4 py-2.5 rounded-xl border border-outline-variant/40 text-center">
+            50 Obras
+          </span>
         </div>
 
         <div id="filtros-livraria" class="flex flex-wrap items-center gap-2 pt-1">
-          <button data-cat="todas" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-forest-900 text-white transition">Todas (50)</button>
-          <button data-cat="Obras Básicas" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition">Obras Básicas (Kardec)</button>
-          <button data-cat="Coleção André Luiz" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition">Coleção André Luiz</button>
-          <button data-cat="Emmanuel & Chico Xavier" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition">Emmanuel & Chico Xavier</button>
-          <button data-cat="Estudo & Mediunidade" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition">Estudo & Mediunidade</button>
-          <button data-cat="Filosofia & Ciência Espírita" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition">Filosofia & Ciência</button>
-          <button data-cat="Romances & História Espírita" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition">Romances & História</button>
+          <button type="button" data-cat="todas" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-primary-container text-on-primary transition-colors">Todas (50)</button>
+          <button type="button" data-cat="Obras Básicas" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors">Obras Básicas (Kardec)</button>
+          <button type="button" data-cat="Coleção André Luiz" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors">Coleção André Luiz</button>
+          <button type="button" data-cat="Emmanuel & Chico Xavier" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors">Emmanuel &amp; Chico Xavier</button>
+          <button type="button" data-cat="Estudo & Mediunidade" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors">Estudo &amp; Mediunidade</button>
+          <button type="button" data-cat="Filosofia & Ciência Espírita" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors">Filosofia &amp; Ciência</button>
+          <button type="button" data-cat="Romances & História Espírita" class="cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors">Romances &amp; História</button>
         </div>
       </div>
 
       <!-- Grid de Livros -->
-      <div id="grid-livraria" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 gap-6">
-        <div class="col-span-full text-center py-16 text-gray-500 text-sm">Carregando acervo da livraria...</div>
+      <div id="grid-livraria" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 sm:gap-6">
+        <div class="col-span-full text-center py-16 text-on-surface-variant text-sm">Carregando acervo da livraria...</div>
       </div>
-
-      <!-- Banner Biblioteca Virtual + PIX -->
-      <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="bg-white rounded-3xl p-7 border border-sand-200 shadow-sm flex flex-col justify-between gap-5">
-          <div>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold uppercase tracking-wider border border-emerald-200 mb-3">
-              <i data-lucide="book-open" class="w-3.5 h-3.5"></i> 100% Gratuito
-            </span>
-            <h3 class="font-serif text-2xl text-forest-950 font-bold">Biblioteca Virtual em EPUB</h3>
-            <p class="text-sm text-gray-600 mt-2 font-light leading-relaxed">
-              Prefere ler no celular, tablet ou Kindle? Disponibilizamos gratuitamente os 100 principais livros espíritas kardecistas em formato EPUB leve para download imediato.
-            </p>
-          </div>
-          <a href="biblioteca.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-forest-900 hover:bg-forest-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition">
-            <i data-lucide="arrow-right" class="w-4 h-4"></i> Acessar Biblioteca Virtual
-          </a>
-        </div>
-
-        <div class="bg-forest-950 text-white rounded-3xl p-7 border border-forest-800 shadow-sm flex flex-col justify-between gap-5">
-          <div>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-400/20 text-gold-400 text-xs font-bold uppercase tracking-wider border border-gold-400/30 mb-3">
-              <i data-lucide="heart" class="w-3.5 h-3.5"></i> Apoio Fraterno
-            </span>
-            <h3 class="font-serif text-2xl text-white font-bold">Colabore com Nossas Obras de Caridade</h3>
-            <p class="text-sm text-forest-200 mt-2 font-light leading-relaxed">
-              Sua contribuição via PIX (CNPJ: <strong class="text-gold-400 font-mono">05.090.857/0001-63</strong>) mantém o atendimento fraterno, a assistência social e a divulgação doutrinária.
-            </p>
-          </div>
-          <button onclick="copiarPix(this)" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gold-400 hover:bg-gold-500 text-forest-950 font-bold text-xs uppercase tracking-wider rounded-xl transition">
-            <i data-lucide="copy" class="w-4 h-4"></i> <span>Copiar Chave PIX (CNPJ)</span>
-          </button>
-        </div>
-      </div>
-
-    </div>
+    </section>
   </main>
 
   <!-- Modal Detalhes da Obra -->
-  <div id="modal-livro" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden items-center justify-center p-4" onclick="fecharModal(event)">
-    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-sand-200 relative" onclick="event.stopPropagation()">
-      <button onclick="fecharModal()" class="absolute top-4 right-4 p-2 rounded-full bg-sand-100 hover:bg-sand-200 text-gray-600" aria-label="Fechar">
-        <i data-lucide="x" class="w-5 h-5"></i>
+  <div id="modal-livro" class="fixed inset-0 z-50 bg-primary/80 backdrop-blur-sm hidden items-center justify-center p-4" onclick="fecharModal()">
+    <div class="bg-surface-container-lowest rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-outline-variant/40 relative max-h-[90vh] overflow-y-auto" onclick="event.stopPropagation()">
+      <button type="button" onclick="fecharModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container text-primary flex items-center justify-center" aria-label="Fechar">
+        <span class="material-symbols-outlined">close</span>
       </button>
       <div class="flex flex-col sm:flex-row gap-6">
-        <img id="m-capa" src="" alt="" class="w-36 h-52 object-cover rounded-xl shadow-md border border-sand-200 mx-auto sm:mx-0 shrink-0">
-        <div class="flex-1">
-          <span id="m-cat" class="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-forest-50 text-forest-800 border border-forest-200 mb-2"></span>
-          <h3 id="m-titulo" class="font-serif text-xl font-bold text-forest-950 leading-snug"></h3>
-          <p id="m-autor" class="text-xs font-semibold text-forest-700 mt-1"></p>
-          <p id="m-sinopse" class="text-sm text-gray-600 mt-3 leading-relaxed font-light"></p>
+        <img id="m-capa" src="" alt="" class="w-32 sm:w-36 h-48 sm:h-52 object-cover rounded-xl shadow-md border border-outline-variant/40 mx-auto sm:mx-0 shrink-0">
+        <div class="flex-1 space-y-2">
+          <span id="m-cat" class="inline-block font-label-sm uppercase px-2.5 py-1 rounded-full bg-secondary-fixed/50 text-secondary"></span>
+          <h3 id="m-titulo" class="font-headline-sm text-xl text-primary"></h3>
+          <p id="m-autor" class="text-xs font-semibold text-secondary"></p>
+          <p id="m-sinopse" class="text-sm text-on-surface-variant leading-relaxed"></p>
         </div>
       </div>
-      <div class="mt-6 pt-5 border-t border-sand-200 bg-sand-50 -mx-6 -mb-6 sm:-mx-8 sm:-mb-8 px-6 py-5 sm:px-8 rounded-b-3xl">
-        <p class="text-xs font-bold text-forest-950 uppercase tracking-wider flex items-center gap-1.5">
-          <i data-lucide="map-pin" class="w-4 h-4 text-gold-600"></i> Como Adquirir Presencialmente
+      <div class="mt-6 pt-5 border-t border-outline-variant/30 space-y-3">
+        <p class="font-label-sm text-primary uppercase">Aquisição presencial na sede</p>
+        <p class="text-xs text-on-surface-variant">
+          Tv. Francisco Caldeira Castelo Branco, 870 — São Brás / Fátima, Belém/PA.
         </p>
-        <p class="text-xs text-gray-600 mt-1">
-          Procure a Livraria do <strong>Centro Espírita Yvon Costa</strong> na <strong>Tv. Francisco Caldeira Castelo Branco, 870 — São Brás, Belém/PA</strong> durante os horários de palestras e estudos.
-        </p>
-        <div class="mt-4 flex flex-wrap gap-2.5">
-          <a href="index.html#localizacao" class="px-4 py-2 bg-forest-900 hover:bg-forest-800 text-white text-xs font-bold uppercase tracking-wider rounded-lg transition">Ver Mapa & Endereço</a>
-          <a href="index.html#programacao" class="px-4 py-2 bg-white hover:bg-sand-100 text-forest-900 border border-sand-300 text-xs font-bold uppercase tracking-wider rounded-lg transition">Ver Horários da Casa</a>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="doacoes.html" class="px-4 py-2 bg-primary-container text-on-primary text-xs font-label-md uppercase rounded-lg hover:bg-tertiary-container transition-colors">Ver Mapa</a>
+          <a href="horarios.html" class="px-4 py-2 border border-primary-container text-primary text-xs font-label-md uppercase rounded-lg hover:bg-surface-container-low transition-colors">Ver Horários</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Rodapé -->
-  <footer class="bg-forest-950 text-forest-300 text-xs py-12 border-t border-forest-900 mt-12">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-forest-900/80 text-center md:text-left">
-        <div class="flex items-center gap-3">
-          <div class="w-9 h-9 rounded-full bg-white p-0.5">
-            <img src="assets/img/logo.jpg" alt="Logo" class="w-full h-full object-contain rounded-full">
-          </div>
-          <div>
-            <span class="font-serif font-bold text-sm text-sand-50 uppercase tracking-wider block">Centro Espírita Yvon Costa</span>
-            <span class="text-[11px] text-forest-400">Fundado em 11/02/1926 • Belém/PA • CNPJ: 05.090.857/0001-63</span>
-          </div>
-        </div>
-        <div class="flex flex-wrap items-center justify-center gap-5 uppercase tracking-wider text-[11px] font-semibold text-forest-400">
-          <a href="index.html#inicio" class="hover:text-sand-100 transition">Início</a>
-          <a href="palestras.html" class="hover:text-sand-100 transition">Palestras</a>
-          <a href="livraria.html" class="hover:text-sand-100 transition text-gold-400">Livraria</a>
-          <a href="biblioteca.html" class="hover:text-sand-100 transition">Biblioteca Virtual</a>
-          <a href="index.html#doacoes" class="hover:text-sand-100 transition">Doe PIX</a>
-        </div>
-      </div>
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-forest-500 text-center sm:text-left">
-        <p>© 2026 Centro Espírita Yvon Costa. Atividades doutrinárias 100% gratuitas.</p>
-        <p>Desenvolvido com carinho e fraternidade.</p>
-      </div>
-    </div>
-  </footer>
+  <div id="site-footer"></div>
 
   <script>
-    lucide.createIcons();
-
-    const mobileBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const iconOpen = document.getElementById('menu-icon-open');
-    const iconClose = document.getElementById('menu-icon-close');
-    mobileBtn.addEventListener('click', () => {
-      const isClosed = mobileMenu.classList.contains('hidden');
-      mobileMenu.classList.toggle('hidden', !isClosed);
-      iconOpen.classList.toggle('hidden', isClosed);
-      iconClose.classList.toggle('hidden', !isClosed);
-    });
-
     let livros = [];
     let catAtual = 'todas';
     let buscaAtual = '';
@@ -337,7 +136,7 @@
         livros = await resp.json();
         renderizar();
       } catch (e) {
-        document.getElementById('grid-livraria').innerHTML = '<div class="col-span-full text-center py-12 text-red-600">Erro ao carregar o catálogo da livraria.</div>';
+        document.getElementById('grid-livraria').innerHTML = '<div class="col-span-full text-center py-12 text-error">Erro ao carregar o catálogo da livraria.</div>';
       }
     }
 
@@ -353,34 +152,31 @@
       const grid = document.getElementById('grid-livraria');
 
       if (!filtrados.length) {
-        grid.innerHTML = '<div class="col-span-full text-center py-14 text-gray-500 text-sm">Nenhuma obra encontrada para este filtro.</div>';
+        grid.innerHTML = '<div class="col-span-full text-center py-14 text-on-surface-variant text-sm">Nenhuma obra encontrada para este filtro.</div>';
         return;
       }
 
-      grid.innerHTML = filtrados.map((b, idx) => `
-        <article class="bg-white rounded-2xl border border-sand-200/90 shadow-sm hover:shadow-lg transition-all duration-200 flex flex-col overflow-hidden group">
-          <div class="relative aspect-[2/3] bg-sand-100 overflow-hidden cursor-pointer" onclick="abrirModal('${b.slug}')">
+      grid.innerHTML = filtrados.map(b => `
+        <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 shadow-sm hover:shadow-editorial transition-all duration-200 flex flex-col overflow-hidden group">
+          <div class="relative aspect-[2/3] bg-surface-container overflow-hidden cursor-pointer" onclick="abrirModal('${b.slug}')">
             <img src="${b.cover}?v=4" alt="Capa de ${b.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
           </div>
-          <div class="p-4 flex-1 flex flex-col justify-between">
+          <div class="p-3.5 sm:p-4 flex-1 flex flex-col justify-between">
             <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-forest-700 block mb-1">${b.category}</span>
-              <h3 class="font-serif font-bold text-sm text-forest-950 leading-snug line-clamp-2 group-hover:text-forest-700 transition cursor-pointer" onclick="abrirModal('${b.slug}')">${b.title}</h3>
-              <p class="text-[11px] font-semibold text-forest-700 mt-1 line-clamp-1">${b.author}</p>
-              <p class="text-xs text-gray-500 mt-2 line-clamp-3 font-light leading-relaxed">${b.synopsis}</p>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-secondary block mb-1 truncate">${b.category}</span>
+              <h3 class="font-serif font-bold text-sm text-primary leading-snug line-clamp-2 cursor-pointer" onclick="abrirModal('${b.slug}')">${b.title}</h3>
+              <p class="text-[11px] font-semibold text-on-surface-variant mt-1 line-clamp-1">${b.author}</p>
             </div>
-            <div class="mt-4 pt-3 border-t border-sand-100 flex items-center justify-between gap-2">
-              <span class="text-[10px] font-bold text-emerald-800 bg-emerald-50 px-2 py-1 rounded-md border border-emerald-200 inline-flex items-center gap-1">
-                <i data-lucide="store" class="w-3 h-3"></i> Na Casa
-              </span>
-              <button onclick="abrirModal('${b.slug}')" class="text-[11px] font-bold text-forest-900 hover:text-gold-600 uppercase tracking-wider inline-flex items-center gap-1">
-                Detalhes <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            <div class="mt-3 pt-3 border-t border-outline-variant/25 flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold text-primary bg-primary-fixed/40 px-2 py-0.5 rounded-md">Na Casa</span>
+              <button type="button" onclick="abrirModal('${b.slug}')" class="text-[11px] font-bold text-primary hover:text-secondary uppercase tracking-wider inline-flex items-center gap-0.5">
+                <span>Detalhes</span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
               </button>
             </div>
           </div>
         </article>
       `).join('');
-      lucide.createIcons();
     }
 
     function abrirModal(slug) {
@@ -412,24 +208,16 @@
       btn.addEventListener('click', () => {
         catAtual = btn.dataset.cat;
         document.querySelectorAll('.cat-btn').forEach(b => {
-          b.className = 'cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sand-100 text-forest-900 hover:bg-sand-200 border border-sand-300 transition';
+          b.className = 'cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/40 transition-colors';
         });
-        btn.className = 'cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-forest-900 text-white transition';
+        btn.className = 'cat-btn px-3.5 py-2 rounded-lg font-label-md text-label-md uppercase bg-primary-container text-on-primary transition-colors';
         renderizar();
       });
     });
 
-    function copiarPix(btn) {
-      const span = btn.querySelector('span');
-      navigator.clipboard.writeText('05.090.857/0001-63').then(() => {
-        span.textContent = '✓ Chave PIX Copiada!';
-        setTimeout(() => span.textContent = 'Copiar Chave PIX (CNPJ)', 2500);
-      });
-    }
-
     carregarLivraria();
   </script>
-  <!-- Telemetria anônima sem cookies — PennerServer Monitor -->
-  <script defer src="js/telemetria.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/telemetria.js"></script>
 </body>
 </html>

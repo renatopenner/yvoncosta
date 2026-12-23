@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horários &amp; Atendimento Fraterno — Centro Espírita Yvon Costa</title>
+  <meta name="description" content="Confira os horários de palestras públicas, plantão do passe, biblioteca presencial, abertura dos portões e Atendimento Fraterno no Centro Espírita Yvon Costa.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body data-page="horarios" class="min-h-screen flex flex-col bg-surface text-on-surface font-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+
+  <div id="site-header"></div>
+
+  <main class="flex-1">
+    <!-- Cabeçalho da Página -->
+    <section class="bg-surface-container-low border-b border-outline-variant/30 py-12 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <span class="font-label-sm text-label-sm text-secondary uppercase">Portas Abertas • Gratuito</span>
+        <h1 class="font-headline-lg-mobile lg:font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-2">
+          Horários &amp; Atendimento Fraterno
+        </h1>
+        <p class="font-body-md sm:font-body-lg text-body-md sm:text-body-lg text-on-surface-variant mt-3 max-w-2xl">
+          Todas as palestras, passes e atendimentos são gratuitos e abertos ao público na Tv. Francisco Caldeira Castelo Branco, 870.
+        </p>
+      </div>
+    </section>
+
+    <!-- Abas de Programação -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <!-- Botões de Filtro / Abas Responsivos -->
+      <div class="flex flex-wrap items-center justify-center gap-2 p-1.5 bg-surface-container-low rounded-xl border border-outline-variant/40 mb-10">
+        <button type="button" onclick="switchHorarioTab('palestras')" id="tab-btn-palestras" class="horario-tab px-4 sm:px-5 py-2.5 rounded-lg font-label-md text-label-md uppercase transition-all bg-primary-container text-on-primary shadow-sm">
+          Palestras Matutinas
+        </button>
+        <button type="button" onclick="switchHorarioTab('passe')" id="tab-btn-passe" class="horario-tab px-4 sm:px-5 py-2.5 rounded-lg font-label-md text-label-md uppercase transition-all text-on-surface-variant hover:text-primary">
+          Plantão do Passe
+        </button>
+        <button type="button" onclick="switchHorarioTab('biblioteca')" id="tab-btn-biblioteca" class="horario-tab px-4 sm:px-5 py-2.5 rounded-lg font-label-md text-label-md uppercase transition-all text-on-surface-variant hover:text-primary">
+          Biblioteca Física
+        </button>
+        <button type="button" onclick="switchHorarioTab('geral')" id="tab-btn-geral" class="horario-tab px-4 sm:px-5 py-2.5 rounded-lg font-label-md text-label-md uppercase transition-all text-on-surface-variant hover:text-primary">
+          Portões Abertos
+        </button>
+      </div>
+
+      <!-- Painel 1: Palestras -->
+      <div id="tab-content-palestras" class="horario-pane bg-surface-container-lowest p-6 sm:p-8 rounded-2xl border border-outline-variant/40 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-outline-variant/30 pb-4">
+          <div>
+            <h2 class="font-headline-sm text-headline-sm text-primary">Palestras Públicas &amp; Evangelho</h2>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Reflexões doutrinárias e fortalecimento moral pela manhã</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm uppercase">Manhã</span>
+        </div>
+
+        <div class="space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-surface-container-low border border-outline-variant/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="font-label-md text-label-md text-primary uppercase">Segunda a Sexta-feira</span>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Duas sessões diárias com expositores espíritas</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant/40 font-mono text-xs font-bold text-primary">08:30 às 09:00</span>
+              <span class="text-xs text-outline">e</span>
+              <span class="px-3 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant/40 font-mono text-xs font-bold text-primary">09:20 às 09:50</span>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-xl bg-surface-container-low border border-outline-variant/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="font-label-md text-label-md text-primary uppercase">Domingo</span>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Reunião Doutrinária para toda a família</p>
+            </div>
+            <span class="px-3 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant/40 font-mono text-xs font-bold text-primary self-start sm:self-auto">09:00 às 10:30</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Painel 2: Plantão do Passe -->
+      <div id="tab-content-passe" class="horario-pane hidden bg-surface-container-lowest p-6 sm:p-8 rounded-2xl border border-outline-variant/40 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-outline-variant/30 pb-4">
+          <div>
+            <h2 class="font-headline-sm text-headline-sm text-primary">Plantão do Passe</h2>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Transmissão fluídica e prece para reequilíbrio espiritual</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm uppercase">Tarde &amp; Noite</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 flex justify-between items-center">
+            <span class="font-medium text-primary">Segunda-feira</span>
+            <span class="font-mono text-sm font-bold text-primary">16:00 às 19:30</span>
+          </div>
+          <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 flex justify-between items-center">
+            <span class="font-medium text-primary">Terça-feira</span>
+            <span class="font-mono text-sm font-bold text-primary">18:00 às 19:30</span>
+          </div>
+          <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 flex justify-between items-center">
+            <span class="font-medium text-primary">Quarta-feira</span>
+            <span class="font-mono text-sm font-bold text-primary">16:00 às 19:30</span>
+          </div>
+          <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 flex justify-between items-center">
+            <span class="font-medium text-primary">Quinta-feira</span>
+            <span class="font-mono text-sm font-bold text-primary">17:30 às 19:30</span>
+          </div>
+          <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 flex justify-between items-center">
+            <span class="font-medium text-primary">Sexta-feira</span>
+            <span class="font-mono text-sm font-bold text-primary">16:00 às 19:30</span>
+          </div>
+          <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 flex justify-between items-center">
+            <span class="font-medium text-primary">Sábado</span>
+            <span class="font-mono text-sm font-bold text-primary">16:00 às 19:30</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Painel 3: Biblioteca Física -->
+      <div id="tab-content-biblioteca" class="horario-pane hidden bg-surface-container-lowest p-6 sm:p-8 rounded-2xl border border-outline-variant/40 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-outline-variant/30 pb-4">
+          <div>
+            <h2 class="font-headline-sm text-headline-sm text-primary">Biblioteca Espírita (Presencial)</h2>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Empréstimo de livros, acervo de estudo e consulta no local</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm uppercase">Livre Acesso</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-surface-container-low uppercase text-on-surface-variant border-b border-outline-variant/40 font-label-sm">
+              <tr>
+                <th class="py-3 px-4">Dia</th>
+                <th class="py-3 px-4 text-center">Manhã</th>
+                <th class="py-3 px-4 text-center">Tarde</th>
+                <th class="py-3 px-4 text-center">Noite</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant/30">
+              <tr>
+                <td class="py-3 px-4 font-bold text-primary">Domingo</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">09h às 11h</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-bold text-primary">Terça-feira</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">18h às 19h15</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-bold text-primary">Quarta-feira</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">16h às 18h</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">18h às 19h15</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-bold text-primary">Quinta-feira</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">09h às 11h</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">18h às 19h15</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-bold text-primary">Sábado</td>
+                <td class="py-3 px-4 text-center text-outline">—</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">16h às 18h</td>
+                <td class="py-3 px-4 text-center font-mono font-bold text-primary">18h às 19h00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pt-4 flex flex-col sm:flex-row gap-3">
+          <a href="biblioteca.html" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 bg-primary-container text-on-primary font-label-lg rounded-lg hover:bg-tertiary-container transition-colors">
+            <span class="material-symbols-outlined text-lg">download</span>
+            <span>Biblioteca Virtual Gratuita</span>
+          </a>
+          <a href="livraria.html" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 border border-primary-container text-primary font-label-lg rounded-lg hover:bg-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-lg">menu_book</span>
+            <span>Livraria Física (50 Obras)</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Painel 4: Portões Abertos -->
+      <div id="tab-content-geral" class="horario-pane hidden bg-surface-container-lowest p-6 sm:p-8 rounded-2xl border border-outline-variant/40 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-outline-variant/30 pb-4">
+          <div>
+            <h2 class="font-headline-sm text-headline-sm text-primary">Abertura dos Portões</h2>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Horários totais de portas abertas na sede</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm uppercase">Semanal</span>
+        </div>
+
+        <div class="divide-y divide-outline-variant/30 text-sm">
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Domingo</span><span class="font-mono font-bold text-primary">9h às 10h30</span></div>
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Segunda-feira</span><span class="font-mono font-bold text-primary">9h às 10h30 • 16h às 19h30</span></div>
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Terça-feira</span><span class="font-mono font-bold text-primary">9h às 10h30 • 18h às 19h30</span></div>
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Quarta-feira</span><span class="font-mono font-bold text-primary">9h às 10h30 • 16h às 19h30</span></div>
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Quinta-feira</span><span class="font-mono font-bold text-primary">9h às 10h30 • 17h30 às 19h30</span></div>
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Sexta-feira</span><span class="font-mono font-bold text-primary">9h às 10h30 • 16h às 19h30</span></div>
+          <div class="flex flex-col sm:flex-row sm:justify-between py-3 gap-1"><span class="font-medium text-primary">Sábado</span><span class="font-mono font-bold text-primary">17h às 19h30</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Atendimento Fraterno -->
+    <section class="bg-primary-container text-on-primary py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 font-label-sm text-label-sm text-secondary-fixed uppercase">
+              <span class="material-symbols-outlined text-lg">verified_user</span>
+              <span>Escuta Sigilosa &amp; Fraterna</span>
+            </div>
+            <h2 class="font-headline-lg-mobile lg:font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-primary">
+              Você não está sozinho na sua caminhada.
+            </h2>
+            <p class="font-body-md sm:font-body-lg text-body-md sm:text-body-lg text-on-primary-container">
+              O <strong class="text-on-primary">Atendimento Fraterno</strong> é um porto seguro para corações aflitos. Um diálogo individual, confidencial e amoroso, com trabalhadores preparados para ouvir suas angústias sob a luz consoladora da Doutrina Espírita.
+            </p>
+            <ul class="space-y-3 text-sm sm:text-base text-on-primary/90">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+                <span>Escuta atenta e sem qualquer tipo de julgamento.</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+                <span>Rigoroso sigilo moral sobre tudo o que for compartilhado.</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+                <span>Orientação espiritual e encaminhamento para preces e passes da Casa.</span>
+              </li>
+            </ul>
+            <div class="p-4 sm:p-5 rounded-xl bg-tertiary-container border border-secondary/30 text-sm text-on-primary/90">
+              <strong class="text-secondary-fixed">Como funciona:</strong> Não é preciso marcar horário. Ao chegar à nossa Casa, procure os atendentes na recepção e solicite o Atendimento Fraterno.
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="w-full max-w-sm rounded-2xl overflow-hidden shadow-2xl border border-secondary/30 bg-white">
+              <img src="assets/img/atendimento-fraterno.png" alt="Cartaz Atendimento Fraterno" class="w-full h-auto object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    function switchHorarioTab(tabId) {
+      document.querySelectorAll('.horario-pane').forEach(p => p.classList.add('hidden'));
+      document.querySelectorAll('.horario-tab').forEach(b => {
+        b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        b.classList.add('text-on-surface-variant');
+      });
+      const pane = document.getElementById('tab-content-' + tabId);
+      const btn = document.getElementById('tab-btn-' + tabId);
+      if (pane) pane.classList.remove('hidden');
+      if (btn) {
+        btn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        btn.classList.remove('text-on-surface-variant');
+      }
+    }
+  </script>
+  <script src="js/layout.js"></script>
+  <script src="js/telemetria.js"></script>
+</body>
+</html>

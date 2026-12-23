@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doações &amp; Contato — Centro Espírita Yvon Costa</title>
+  <meta name="description" content="Apoie as obras assistenciais do Centro Espírita Yvon Costa via Chave PIX (05.090.857/0001-63) e veja como chegar à nossa sede em Belém/PA.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body data-page="doacoes" class="min-h-screen flex flex-col bg-surface text-on-surface font-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+
+  <div id="site-header"></div>
+
+  <main class="flex-1">
+    <section class="bg-surface-container-low border-b border-outline-variant/30 py-12 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <span class="font-label-sm text-label-sm text-secondary uppercase">Caridade &amp; Presença</span>
+        <h1 class="font-headline-lg-mobile lg:font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-2">
+          Doações &amp; Contato
+        </h1>
+        <p class="font-body-md sm:font-body-lg text-body-md sm:text-body-lg text-on-surface-variant mt-3 max-w-2xl">
+          Contribua com a manutenção da Casa e nossas obras sociais, ou visite-nos pessoalmente em Belém do Pará.
+        </p>
+      </div>
+    </section>
+
+    <!-- PIX e Doações -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Card PIX -->
+        <div class="lg:col-span-7 bg-primary-container text-on-primary rounded-2xl p-7 sm:p-10 flex flex-col justify-between shadow-editorial">
+          <div>
+            <div class="inline-flex items-center gap-2 text-secondary-fixed mb-4">
+              <span class="material-symbols-outlined">favorite</span>
+              <span class="font-label-sm text-label-sm uppercase">Apoio Fraterno • Sem Fins Lucrativos</span>
+            </div>
+            <h2 class="font-headline-md text-headline-md text-on-primary mb-4">
+              Contribua via PIX
+            </h2>
+            <p class="font-body-md text-body-md text-on-primary-container mb-8">
+              Cada contribuição ajuda a custear a distribuição de cestas básicas pela Diretoria de Assistência, o Projeto Renascer com as idosas, a caravana à Colônia do Prata e a manutenção da sede centenária.
+            </p>
+          </div>
+
+          <div class="bg-tertiary-container border border-secondary/35 rounded-xl p-5 sm:p-6 space-y-4">
+            <div>
+              <p class="font-label-sm text-label-sm text-secondary-fixed uppercase">Chave PIX (CNPJ)</p>
+              <p class="font-headline-sm text-2xl text-on-primary tracking-wide mt-1">05.090.857/0001-63</p>
+              <p class="text-xs text-on-primary-container mt-1">Centro Espírita Yvon Costa • Banco Bradesco</p>
+            </div>
+            <button type="button" onclick="copiarPix('copy-pix-page-text')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-secondary-fixed-dim hover:text-on-secondary-fixed transition-colors">
+              <span class="material-symbols-outlined text-lg">content_copy</span>
+              <span id="copy-pix-page-text">Copiar Chave PIX</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Doações Presenciais -->
+        <div class="lg:col-span-5 bg-surface-container-lowest rounded-2xl p-7 sm:p-10 border border-outline-variant/40 flex flex-col justify-between shadow-sm">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 text-secondary">
+              <span class="material-symbols-outlined">inventory_2</span>
+              <span class="font-label-sm text-label-sm uppercase">Doações Materiais</span>
+            </div>
+            <h2 class="font-headline-md text-headline-md text-primary">
+              Alimentos &amp; Enxovais
+            </h2>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Você também pode entregar alimentos não perecíveis, itens de higiene, roupas e livros espíritas diretamente na recepção da Casa nos horários de funcionamento.
+            </p>
+            <div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/30 text-sm space-y-1">
+              <p class="font-semibold text-primary">Diretoria de Assistência Social</p>
+              <p class="text-on-surface-variant">Recebimento durante palestras matutinas e plantões do passe.</p>
+            </div>
+          </div>
+          <a href="horarios.html" class="mt-6 inline-flex items-center justify-center gap-2 border border-primary-container text-primary font-label-lg text-label-lg px-5 py-3 rounded-lg hover:bg-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-lg">schedule</span>
+            <span>Ver Horários de Abertura</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização & Mapa -->
+    <section class="bg-surface-container-low py-12 sm:py-16 border-t border-outline-variant/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="font-label-sm text-label-sm text-secondary uppercase">Visite a nossa Casa</span>
+            <h2 class="font-headline-md text-headline-md text-primary">Endereço &amp; Rotas</h2>
+            <div class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+              <p>
+                <strong class="text-primary">Travessa Francisco Caldeira Castelo Branco, nº 870</strong><br>
+                Bairro São Brás / Fátima • Belém - PA<br>
+                <span class="text-sm">CEP: 66063-000</span>
+              </p>
+              <p class="text-sm">
+                Ponto de referência: Entre Av. Gov. José Malcher e Av. Magalhães Barata. Fácil acesso por transporte público e estacionamento nas vias próximas.
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <a href="https://maps.google.com/?q=-1.450322,-48.470949" target="_blank" rel="noopener noreferrer"
+                class="flex-1 inline-flex items-center justify-center gap-2 bg-primary-container text-on-primary font-label-lg px-5 py-3 rounded-lg hover:bg-tertiary-container transition-colors">
+                <span class="material-symbols-outlined text-lg">navigation</span>
+                <span>Google Maps</span>
+              </a>
+              <a href="https://waze.com/ul?ll=-1.450322,-48.470949&navigate=yes" target="_blank" rel="noopener noreferrer"
+                class="flex-1 inline-flex items-center justify-center gap-2 border border-primary-container text-primary font-label-lg px-5 py-3 rounded-lg hover:bg-surface-container-lowest transition-colors">
+                <span class="material-symbols-outlined text-lg">directions</span>
+                <span>Waze</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl overflow-hidden shadow-editorial border border-outline-variant/40 h-72 sm:h-96 bg-surface-container">
+              <iframe class="w-full h-full border-0"
+                src="https://maps.google.com/maps?q=-1.450322,-48.470949&hl=pt-BR&z=17&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Localização do Centro Espírita Yvon Costa em Belém"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/telemetria.js"></script>
+</body>
+</html>

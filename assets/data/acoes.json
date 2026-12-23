@@ -1,0 +1,84 @@
+{
+  "acoesNatal2026": [
+    {
+      "id": "cestas-natal-2026",
+      "categoria": "natal-2026",
+      "badge": "Diretoria de Assistência • Dezembro 2026",
+      "titulo": "Entrega de Cestas de Natal",
+      "subtitulo": "Solidariedade e cuidado com as famílias assistidas pelo Centro Espírita Yvon Costa",
+      "descricao": "Acompanhando a entrega das cestas de Natal que o Centro Espírita Yvon Costa, através da Diretoria de Assistência, realiza com tanto zelo e dedicação. Parabéns a todos os integrantes e voluntários da Diretoria Assistencial pelo empenho em levar alimento, carinho e esperança neste Natal.",
+      "capa": "assets/img/acoes/cestas-natal-2026/cesta-01.jpg",
+      "fotos": [
+        { "src": "assets/img/acoes/cestas-natal-2026/cesta-01.jpg", "legenda": "Organização dos panetones e sacolas natalinas pela equipe da Diretoria de Assistência" },
+        { "src": "assets/img/acoes/cestas-natal-2026/cesta-02.jpg", "legenda": "Preparação das cestas de Natal para distribuição às famílias assistidas" },
+        { "src": "assets/img/acoes/cestas-natal-2026/cesta-03.jpg", "legenda": "Voluntários unidos na montagem e conferência dos mantimentos" },
+        { "src": "assets/img/acoes/cestas-natal-2026/cesta-04.jpg", "legenda": "Cestas embaladas e prontas para entrega fraterna" },
+        { "src": "assets/img/acoes/cestas-natal-2026/cesta-05.jpg", "legenda": "Registro da mobilização natalina da Diretoria Assistencial do CEYC" }
+      ]
+    },
+    {
+      "id": "renascer-natal-2026",
+      "categoria": "natal-2026",
+      "badge": "Projeto Renascer • Dezembro 2026",
+      "titulo": "Comemoração de Natal com as Idosas do Projeto Renascer",
+      "subtitulo": "Tarde de confraternização, afeto, música e mesa fraterna",
+      "descricao": "Um encontro repleto de ternura, alegria e acolhimento reunindo as idosas assistidas pelo Projeto Renascer e os voluntários da Casa. Celebramos o espírito natalino com mesa partilhada, abraços fraternos, homenagens e gratidão por mais um ano de caminhada juntos.",
+      "capa": "assets/img/acoes/renascer-natal-2026/renascer-01.jpg",
+      "fotos": [
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-01.jpg", "legenda": "Mesa natalina preparada com carinho para as idosas do Projeto Renascer" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-02.jpg", "legenda": "Momento de confraternização e alegria no Projeto Renascer" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-03.jpg", "legenda": "Idosas e voluntários reunidos na celebração de Natal" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-04.jpg", "legenda": "Partilha fraterna e sorrisos durante o encontro natalino" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-05.jpg", "legenda": "Acolhimento e convivência amorosa com as assistidas" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-06.jpg", "legenda": "Atividades e homenagens de fim de ano no Projeto Renascer" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-07.jpg", "legenda": "Registros de afeto entre voluntários e participantes" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-08.jpg", "legenda": "Confraternização natalina no salão do CEYC" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-09.jpg", "legenda": "Lembranças e momentos especiais da celebração" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-10.jpg", "legenda": "Alegria compartilhada no encerramento das atividades de 2026" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-11.jpg", "legenda": "Integração e cuidado fraterno com a terceira idade" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-12.jpg", "legenda": "Voluntários servindo com dedicação na festa de Natal" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-13.jpg", "legenda": "Mesa de confraternização do Projeto Renascer" },
+        { "src": "assets/img/acoes/renascer-natal-2026/renascer-14.jpg", "legenda": "Encerramento abençoado da comemoração natalina" }
+      ]
+    }
+  ],
+  "projetosContinuos": [
+    {
+      "id": "colonia-do-prata",
+      "categoria": "continuos",
+      "badge": "Caravana Fraterna • Pará",
+      "titulo": "Ação Social na Colônia do Prata",
+      "descricao": "Caravanas periódicas de assistência material, amparo espiritual e convivência fraterna levando cestas básicas, itens de higiene e palavras de consolo à comunidade da Colônia do Prata.",
+      "youtubeId": "XRUrmrQzRZ8",
+      "imagem": "assets/img/acao-colonia-prata-2026.jpg"
+    },
+    {
+      "id": "feirinha-renascer",
+      "categoria": "continuos",
+      "badge": "Economia Solidária & Caridade",
+      "titulo": "Feirinha do Projeto Renascer",
+      "descricao": "Iniciativa que apoia a geração de renda, o artesanato e a arrecadação de fundos para sustentar as ações assistenciais e o acolhimento das famílias e idosas atendidas pela Casa.",
+      "imagem": "assets/img/feirinha-renascer-2026.jpg"
+    }
+  ],
+  "eventosConvites": [
+    {
+      "id": "encontro-voluntarios-2026",
+      "categoria": "eventos",
+      "badge": "Confraternização • Dezembro 2026",
+      "titulo": "3º Encontro de Voluntários do CEYC",
+      "descricao": "Celebração de tudo o que construímos juntos ao longo do ano do Centenário, fortalecendo os laços de trabalho no bem e gratidão entre todas as diretorias.",
+      "imagem": "assets/img/convite-encontro-voluntarios-2026.jpg"
+    },
+    {
+      "id": "palestra-saude-mental-dez2026",
+      "categoria": "eventos",
+      "badge": "Palestra Especial • 07/12/2026",
+      "titulo": "Saúde Mental à Luz do Espiritismo: Depressão e Vazio Existencial",
+      "descricao": "Exposição de Clodomil Moura integrando neurociência, Logoterapia e Doutrina Espírita. Disponível na íntegra em nosso canal oficial.",
+      "imagem": "assets/img/saude-mental-depressao-vazio-2026.jpg",
+      "linkUrl": "palestras.html",
+      "linkTexto": "Assistir na página de Palestras"
+    }
+  ]
+}
